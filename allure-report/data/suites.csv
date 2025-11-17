@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","31304","should login successfully with valid credentials","","Mon Nov 17 22:50:43 GMT+06:00 2025","broken","Mon Nov 17 22:51:15 GMT+06:00 2025","Login Feature","login.spec.ts","",""
+"","6963","Should login successfully on HerokuApp","","Mon Nov 17 23:07:15 GMT+06:00 2025","passed","Mon Nov 17 23:07:22 GMT+06:00 2025","","login.spec.ts","",""
+"","1316","basic test","","Mon Nov 17 23:07:15 GMT+06:00 2025","passed","Mon Nov 17 23:07:16 GMT+06:00 2025","","example.spec.ts","",""
