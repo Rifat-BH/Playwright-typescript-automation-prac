@@ -1,7 +1,7 @@
 // tests/login.spec.ts
 import { test, expect } from '@playwright/test';
-import LoginPage from '../pages/LoginPage';
-import MyPage from '../pages/myPage';
+import LoginPage from '../../pages/herokuapp/LoginPage';
+import MyPage from '../../pages/herokuapp/myPage';
 
 test('Should login successfully on HerokuApp', async ({ page }) => {
   const loginPage = new LoginPage(page);
